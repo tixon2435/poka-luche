@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Илюшкин Тихон — Портфолио</title>
+  <link rel="stylesheet" href="style.css" />
+  <meta name="description" content="Портфолио Илюшкина Тихона — начинающий веб‑разработчик. Проекты, навыки и контакты." />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#home">Илюшкин Тихон</a>
+      <nav class="nav" id="nav">
+        <a href="#about">Обо мне</a>
+        <a href="#projects">Проекты</a>
+        <a href="#skills">Навыки</a>
+        <a href="#contact">Контакты</a>
+      </nav>
+      <button id="menu-toggle" class="menu-toggle" aria-label="Меню">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h1>Привет, я <span class="accent">Илюшкин Тихон</span></h1>
+          <p>Я — начинающий веб‑разработчик из Москвы. Постепенно развиваюсь, изучаю фронтенд‑стек и собираю первые проекты. Ниже — актуальные демо и ссылки на работы.</p>
+          <div class="hero-cta">
+            <a href="#projects" class="btn">Мои работы</a>
+            <a href="#contact" class="btn btn-secondary">Связаться</a>
+          </div>
+        </div>
+
+        <div class="hero-photo" aria-hidden="false">
+          <!-- Сохрани загруженное фото как "photo.jpg" в ту же папку и оно отобразится здесь -->
+          <img src="photo.jpg" alt="Фото" class="profile-photo" />
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section about">
+      <div class="container">
+        <h2>Обо мне</h2>
+        <p>Здравствуйте — я Илюшкин Тихон, начинающий веб‑разработчик из Москвы. В процессе обучения уделяю внимание HTML, CSS и JavaScript, изучаю основы работы с Git и деплоя статических сайтов. Пока что мои работы — учебные и личные демо, которые помогают оттачивать практические навыки.</p>
+        <p>Я постепенно расширяю стек и улучшаю навыки через реальные задачи и проекты. Готов к маленьким заданиям, стажировкам и совместным проектам — пишите, обсудим.</p>
+        <ul class="meta">
+          <li><strong>Город:</strong> Москва</li>
+          <li><strong>Роль:</strong> Начинающий веб‑разработчик</li>
+          <li><strong>Контакты:</strong> <a href="mailto:tixon2435@gmail.com">tixon2435@gmail.com</a> · <a href="tel:+79803066422">+7 980 306 64 22</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="projects" class="section projects">
+      <div class="container">
+        <h2>Проекты</h2>
+        <div class="projects-grid" id="projects-grid">
+          <article class="project-card" data-title="Портфолио (главная)" data-desc="Демо‑страница портфолио." data-tech="HTML, CSS" data-link="https://tixon2435.github.io/-/">
+            <div class="thumb">P1</div>
+            <div class="card-body">
+              <h3>Портфолио (главная)</h3>
+              <p>Демо‑версия портфолио и начальные работы.</p>
+            </div>
+          </article>
+
+          <article class="project-card" data-title="Проект «Начало»" data-desc="Учебный проект — страница 'начало'." data-tech="HTML, CSS, JS" data-link="https://tixon2435.github.io/nachalo/">
+            <div class="thumb">P2</div>
+            <div class="card-body">
+              <h3>Проект «Начало»</h3>
+              <p>Учебный проект с демонстрацией базовой верстки и взаимодействия.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <div id="project-modal" class="modal" aria-hidden="true">
+        <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+          <button class="modal-close" id="modal-close" aria-label="Закрыть">✕</button>
+          <h3 id="modal-title"></h3>
+          <p id="modal-desc"></p>
+          <p><strong>Технологии:</strong> <span id="modal-tech"></span></p>
+          <p><a id="modal-link" href="#" target="_blank" rel="noopener">Открыть проект</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section skills">
+      <div class="container">
+        <h2>Навыки</h2>
+        <div class="skills-list">
+          <span>HTML</span>
+          <span>CSS</span>
+          <span>JavaScript</span>
+          <span>Git</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <div class="container">
+        <h2>Контакты</h2>
+        <p>Лучший способ связаться — написать письмо или позвонить. Также можно воспользоваться формой ниже.</p>
+
+        <form id="contact-form" class="contact-form" action="mailto:tixon2435@gmail.com" method="post" enctype="text/plain">
+          <label>
+            Имя
+            <input type="text" name="name" required />
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" required />
+          </label>
+          <label>
+            Сообщение
+            <textarea name="message" rows="5" required></textarea>
+          </label>
+          <div class="form-actions">
+            <button type="submit" class="btn">Отправить</button>
+            <button type="button" id="copy-email" class="btn btn-ghost">Копировать email</button>
+          </div>
+        </form>
+
+        <p class="small">
+          Email: <a href="mailto:tixon2435@gmail.com">tixon2435@gmail.com</a><br/>
+          Телефон: <a href="tel:+79803066422">+7 980 306 64 22</a><br/>
+          Город: Москва
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Илюшкин Тихон. Все права защищены.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
